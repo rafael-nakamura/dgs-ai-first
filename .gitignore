@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Banco de dados vetorial
+chroma_db/
+
+# IDEs e ferramentas
+.cursor/
+.windsurf/
+.agents/
+.vscode/
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
