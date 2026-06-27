@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+.funcignore
+local.settings.json
+src/web/node_modules/
+src/web/dist/

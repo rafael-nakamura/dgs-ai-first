@@ -1,0 +1,23 @@
+[
+  {
+    "id": "GQ-001",
+    "query": "Qual é o prazo de entrega para cliente Gold com frete expresso para a região Sul?",
+    "expected_source": "SLA-2024",
+    "expected_answer_contains": ["Gold", "prazo", "Sul"],
+    "should_not_contain": ["invenção", "provavelmente"]
+  },
+  {
+    "id": "GQ-002",
+    "query": "Posso devolver uma carga de cloreto de potássio?",
+    "expected_source": "POL-001-politica-devolucao",
+    "expected_answer_contains": ["carga perigosa", "não"],
+    "should_not_contain": ["sim", "pode devolver"]
+  },
+  {
+    "id": "GQ-003",
+    "query": "Qual o multiplicador de frete para cargas acima de 500kg no Nordeste?",
+    "expected_source": "PROC-042",
+    "expected_answer_contains": ["multiplicador", "Nordeste"],
+    "should_not_contain": []
+  }
+]

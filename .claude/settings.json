@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find c:/Git/IAFirst-DGS -maxdepth 3 -not -path \"*/\\\\.git/*\" | sort)",
+      "Read(//c/Git/IAFirst-DGS/*/.git/**)",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Git\\\\IAFirst-DGS\\\\novatech-assistant\" -Recurse -File | Select-Object -ExpandProperty FullName | ForEach-Object { $_.Replace\\(\"c:\\\\Git\\\\IAFirst-DGS\\\\novatech-assistant\\\\\", \"\"\\) } | Sort-Object)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Git\\\\IAFirst-DGS\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(grep -E \"\\(README|\\\\.md$\\)\")",
+      "Bash(Select-Object Name, Mode)",
+      "Bash(Get-ChildItem -Recurse \"c:\\\\Git\\\\IAFirst-DGS\\\\Exercicios\\\\Prática 2\\\\\" -ErrorAction SilentlyContinue | Select-Object FullName | Sort-Object FullName)"
+    ],
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push -f *)",
+      "Bash(git reset --hard*)",
+      "Bash(git checkout -- *)",
+      "Bash(git clean -f*)"
+    ]
+  }
+}
