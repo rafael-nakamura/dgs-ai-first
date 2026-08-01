@@ -39,6 +39,7 @@ Assistente conversacional interno para atendentes da NovaTech Logística. Respon
 - Nomear arquivos em kebab-case, tipos e interfaces em PascalCase
 - Funções puras e pequenas — máximo 40 linhas por função
 - Exportar tipos junto com o módulo que os define
+- Imports estáticos no topo (nunca require dinâmico)."
 
 ### Commits
 - Seguir Conventional Commits: `feat:`, `fix:`, `refactor:`, `test:`, `docs:`
@@ -49,6 +50,7 @@ Assistente conversacional interno para atendentes da NovaTech Logística. Respon
 - Usar custom errors de `src/shared/errors.ts`
 - Toda chamada externa (Azure AI Search, Azure OpenAI) deve ter retry com exponential backoff
 - Logar com `pino` antes de propagar erros
+- Nunca logar dados pessoais (e-mail, nome). 
 
 ### Gerenciamento de Contexto (ADR-0002)
 - Context budget por query: ~4K tokens system prompt + ~8K chunks + pergunta + histórico (3 turnos)

@@ -10,6 +10,10 @@ const envSchema = z.object({
   AZURE_SEARCH_INDEX_NAME: z.string().default('novatech-docs'),
   SEARCH_TOP_K: z.coerce.number().default(5),
   MAX_CONTEXT_TOKENS: z.coerce.number().default(12500),
+  COSMOS_ENDPOINT: z.string().url(),
+  COSMOS_KEY: z.string().min(1),
+  COSMOS_DATABASE_NAME: z.string().default('novatech'),
+  COSMOS_FEEDBACK_CONTAINER: z.string().default('feedbacks'),
 });
 
 export const config = envSchema.parse(process.env);
